@@ -26,6 +26,7 @@ public class signup extends HttpServlet {
         String username = request.getParameter("username");
         String password = request.getParameter("password");
         PrintWriter out = response.getWriter();
+        System.out.println("Hi this is a change")
 
         try {
             Class.forName("org.postgresql.Driver");
